@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AudioLoopbackDelay.Core", "src\AudioLoopbackDelay.Core\AudioLoopbackDelay.Core.csproj", "{642A9CE5-ECD8-478A-A9D6-6B5747D74A51}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AudioLoopbackDelay", "src\AudioLoopbackDelay\AudioLoopbackDelay.csproj", "{4E9F1F53-9769-4AD9-A64A-7750686FCD3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AudioLoopbackDelay.Core.Tests", "tests\AudioLoopbackDelay.Core.Tests\AudioLoopbackDelay.Core.Tests.csproj", "{ABF2EA9E-7961-4678-BFF8-575B177488EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{642A9CE5-ECD8-478A-A9D6-6B5747D74A51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{642A9CE5-ECD8-478A-A9D6-6B5747D74A51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{642A9CE5-ECD8-478A-A9D6-6B5747D74A51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{642A9CE5-ECD8-478A-A9D6-6B5747D74A51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E9F1F53-9769-4AD9-A64A-7750686FCD3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E9F1F53-9769-4AD9-A64A-7750686FCD3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E9F1F53-9769-4AD9-A64A-7750686FCD3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E9F1F53-9769-4AD9-A64A-7750686FCD3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABF2EA9E-7961-4678-BFF8-575B177488EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABF2EA9E-7961-4678-BFF8-575B177488EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABF2EA9E-7961-4678-BFF8-575B177488EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABF2EA9E-7961-4678-BFF8-575B177488EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
