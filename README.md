@@ -1,0 +1,2 @@
+# Audio-Loopback-Delay
+一个参考jack_delay和jack_delay-gui的windows平台的音频延迟测试软件，支持asio与wasapi兼容模式
